@@ -1,0 +1,231 @@
+{
+ "v": 1,
+ "publicado": "2026-12-23",
+ "itens": [
+  {
+   "id": "bol-sarampo-am-2026-12",
+   "d": "sarampo",
+   "tipo": "surto",
+   "n": 3,
+   "t": "2026-12-17",
+   "ate": "2027-01-31",
+   "ufs": [
+    "AM"
+   ],
+   "municipios": [
+    {
+     "c": "1303908",
+     "n": 7
+    },
+    {
+     "c": "1300607",
+     "n": 4
+    },
+    {
+     "c": "1304062",
+     "n": 2
+    },
+    {
+     "c": "1300201",
+     "n": 2
+    }
+   ],
+   "fonte": {
+    "nome": "FVS-AM, na Agência Brasil",
+    "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/amazonas-registra-45-casos-de-sarampo-na-triplice-fronteira"
+   },
+   "pt": {
+    "titulo": "Sarampo no Alto Solimões",
+    "texto": "Surto ativo na fronteira com Peru e Colômbia: 45 casos confirmados de 1º de setembro a 14 de dezembro, 30 deles de moradores do Peru. Quase 9 em cada 10 não tinham vacina.",
+    "fazer": "Confira a caderneta: a vacina é a tríplice viral, de graça no SUS. Febre com manchas vermelhas e tosse, coriza ou olhos vermelhos: use máscara e procure uma unidade de saúde."
+   },
+   "ru": {
+    "titulo": "Корь в Алту-Солимойнс",
+    "texto": "Активная вспышка на границе с Перу и Колумбией: 45 подтверждённых случаев с 1 сентября по 14 декабря, 30 из них - жители Перу. Почти 9 из 10 заболевших не были привиты.",
+    "fazer": "Проверьте прививочную карту: нужна вакцина tríplice viral, в SUS бесплатно. Температура с красной сыпью и кашель, насморк или красные глаза: наденьте маску и идите в поликлинику."
+   }
+  },
+  {
+   "id": "bol-sarampo-br-2026-12",
+   "d": "sarampo",
+   "tipo": "casos",
+   "n": 1,
+   "t": "2026-12-08",
+   "ate": "2027-01-22",
+   "ufs": [
+    "SP",
+    "AC",
+    "RJ"
+   ],
+   "municipios": [],
+   "fonte": {
+    "nome": "Ministério da Saúde, semana 49",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/s/sarampo/situacao-epidemiologica"
+   },
+   "pt": {
+    "titulo": "Sarampo no Brasil em 2026",
+    "texto": "75 casos confirmados até 8 de dezembro: São Paulo 41, Amazonas 31, Acre 2, Rio de Janeiro 1. Só o surto do Amazonas continua ativo; os outros foram encerrados.",
+    "fazer": "Quem vai viajar ou cuida de bebês: confira se tem a tríplice viral na caderneta."
+   },
+   "ru": {
+    "titulo": "Корь в Бразилии в 2026 году",
+    "texto": "75 подтверждённых случаев к 8 декабря: Сан-Паулу 41, Амазонас 31, Акри 2, Рио-де-Жанейро 1. Активна только вспышка в Амазонас, остальные закрыты.",
+    "fazer": "Если едете в поездку или ухаживаете за младенцем, проверьте, есть ли в карте прививка tríplice viral."
+   }
+  },
+  {
+   "id": "bol-febre-amarela-2026-12",
+   "d": "febre_amarela",
+   "tipo": "temporada",
+   "n": 2,
+   "t": "2026-12-10",
+   "ate": "2027-05-31",
+   "ufs": [
+    "SP",
+    "PA",
+    "MG",
+    "TO"
+   ],
+   "municipios": [
+    {
+     "c": "3526308",
+     "n": 6
+    },
+    {
+     "c": "1500305",
+     "n": 4
+    },
+    {
+     "c": "3513405",
+     "n": 2
+    },
+    {
+     "c": "3513603",
+     "n": 1
+    },
+    {
+     "c": "3502754",
+     "n": 1
+    },
+    {
+     "c": "3526803",
+     "n": 1
+    }
+   ],
+   "fonte": {
+    "nome": "OPAS, alerta de 10/12/2026",
+    "url": "https://www.paho.org/pt/documentos/alerta-epidemiologico-febre-amarela-na-regiao-das-americas-10-dezembro-2026"
+   },
+   "pt": {
+    "titulo": "Febre amarela: começou a temporada",
+    "texto": "De dezembro a maio o risco é maior em áreas de mata. Em 2026, até o fim de novembro: 15 casos em pessoas e 8 mortes, nenhum vacinado, e 36 macacos com o vírus, 34 deles em Minas Gerais. No mapa: municípios onde pessoas pegaram a doença em 2026.",
+    "fazer": "Vai à mata, sítio ou cachoeira: confira se tomou a vacina; precisa de pelo menos 10 dias antes. Macaco morto ou doente: não toque, avise a saúde do município. Macaco não transmite a doença."
+   },
+   "ru": {
+    "titulo": "Жёлтая лихорадка: начался сезон",
+    "texto": "С декабря по май риск выше в лесных местах. В 2026 году к концу ноября: 15 случаев у людей и 8 смертей, никто не был привит, и 36 обезьян с вирусом, 34 из них в Минас-Жерайс. На карте - муниципалитеты, где люди заразились в 2026 году.",
+    "fazer": "Едете в лес, на дачу или к водопаду: проверьте, есть ли прививка; её делают минимум за 10 дней. Мёртвая или больная обезьяна: не трогайте, сообщите в службу здоровья города. Обезьяна людей не заражает."
+   }
+  },
+  {
+   "id": "bol-mpox-br-2026-12",
+   "d": "mpox",
+   "tipo": "casos",
+   "n": 2,
+   "t": "2026-12-22",
+   "ate": "2027-02-05",
+   "ufs": [
+    "SP",
+    "RJ",
+    "CE"
+   ],
+   "municipios": [],
+   "fonte": {
+    "nome": "Ministério da Saúde, nota de 22/12/2026, na imprensa",
+    "url": "https://www.tnh1.com.br/noticia/nid/brasil-tem-3379-casos-de-mpox-e-cinco-mortes-em-2026-diz-ministerio-da-saude/"
+   },
+   "pt": {
+    "titulo": "Mpox: mais casos que em 2025",
+    "texto": "3.379 casos confirmados em 2026 (1.081 em todo o ano de 2025) e 5 mortes. São Paulo 1.024, Rio de Janeiro 894, Ceará 486 - nesses estados os casos caem nas últimas semanas; na Paraíba, Maranhão, Bahia, Pernambuco e Rio Grande do Sul sobem, em número menor.",
+    "fazer": "Passa por contato direto com as lesões da pele. Apareceram bolhas ou feridas com febre ou ínguas: evite contato próximo e procure uma unidade de saúde. Não divida toalhas, roupas e talheres."
+   },
+   "ru": {
+    "titulo": "Мпокс: случаев больше, чем в 2025",
+    "texto": "3 379 подтверждённых случаев в 2026 году (1 081 за весь 2025 год) и 5 смертей. Сан-Паулу 1 024, Рио-де-Жанейро 894, Сеара 486 - там в последние недели случаев всё меньше; в Параибе, Мараньяне, Баие, Пернамбуку и Риу-Гранди-ду-Сул растёт, но случаев мало.",
+    "fazer": "Передаётся при прямом контакте с высыпаниями на коже. Появились пузырьки или язвочки с температурой или увеличенными лимфоузлами: избегайте близкого контакта и идите в поликлинику. Не делитесь полотенцами, одеждой и приборами."
+   }
+  },
+  {
+   "id": "bol-gripe-norte-2027",
+   "d": "gripe",
+   "tipo": "campanha",
+   "n": 1,
+   "t": "2026-12-15",
+   "inicio": "2027-01-16",
+   "dia_d": "2027-01-16",
+   "ate": "2027-05-31",
+   "ufs": [
+    "AC",
+    "AM",
+    "AP",
+    "PA",
+    "RO",
+    "RR",
+    "TO"
+   ],
+   "municipios": [],
+   "fonte": {
+    "nome": "Ministério da Saúde, informe da semana 49",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/covid-19/publicacoes-tecnicas/informes/informe-svsa-sindromes-gripais-se-49.pdf"
+   },
+   "pt": {
+    "titulo": "Vacina da gripe na Região Norte",
+    "texto": "Campanha de 16 de janeiro a 31 de maio de 2027. Dia D: 16 de janeiro.",
+    "fazer": "Leve a caderneta e um documento à sala de vacina mais perto. Os grupos de cada fase, a secretaria de saúde do município informa."
+   },
+   "ru": {
+    "titulo": "Прививка от гриппа на Севере",
+    "texto": "Кампания с 16 января по 31 мая 2027 года. Общий день (Dia D): 16 января.",
+    "fazer": "Возьмите прививочную карту и документ и идите в ближайший зал вакцинации. Какие группы прививают сейчас, скажет секретариат здоровья города."
+   }
+  }
+ ],
+ "espii": [
+  {
+   "d": "ebola",
+   "c": [
+    "CD"
+   ],
+   "desde": "2026-05-17",
+   "revisto": "2026-11-18",
+   "url": "https://cdn.who.int/media/docs/default-source/documents/ihr/temporary-recommendations-third-bvd-ihr-ec-meeting-25112026.pdf"
+  }
+ ],
+ "mundo": {
+  "ebola": {
+   "t": "2026-12-18",
+   "pt": "Vírus Bundibugyo, desde maio de 2026: 13.392 casos confirmados e 6.710 mortes até 15 de dezembro. Não há vacina para este vírus. No Brasil não há caso confirmado, e o Ministério da Saúde considera o risco baixo.",
+   "ru": "Вирус Бундибуджо, с мая 2026 года: 13 392 подтверждённых случая и 6 710 смертей к 15 декабря. Вакцины от этого вируса нет. В Бразилии подтверждённых случаев нет, Минздрав считает риск низким."
+  },
+  "nipah": {
+   "t": "2026-12-19",
+   "pt": "7 casos confirmados e 5 mortes no estado de Telangana, em dezembro. A origem ainda é investigada.",
+   "ru": "7 подтверждённых случаев и 5 смертей в штате Телангана в декабре. Источник ещё ищут."
+  },
+  "mers": {
+   "t": "2026-12-20",
+   "pt": "3 casos confirmados e 1 morte em Urumqi, no oeste da China.",
+   "ru": "3 подтверждённых случая и 1 смерть в Урумчи, на западе Китая."
+  },
+  "mpox": {
+   "t": "2026-12-18",
+   "pt": "5 casos da variante Ia, os primeiros na Alemanha.",
+   "ru": "5 случаев варианта Ia, первые в Германии."
+  },
+  "febre_amarela": {
+   "t": "2026-12-18",
+   "pt": "164 casos confirmados e pelo menos 43 mortes em 10 países africanos em 2026. Muitos países pedem o certificado de vacina na entrada.",
+   "ru": "164 подтверждённых случая и не меньше 43 смертей в 10 странах Африки в 2026 году. Многие страны требуют на въезде сертификат о прививке."
+  }
+ }
+}
