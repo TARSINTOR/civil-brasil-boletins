@@ -141,17 +141,17 @@
    ],
    "municipios": [],
    "fonte": {
-    "nome": "Ministério da Saúde, nota de 22/12/2026, na imprensa",
-    "url": "https://www.tnh1.com.br/noticia/nid/brasil-tem-3379-casos-de-mpox-e-cinco-mortes-em-2026-diz-ministerio-da-saude/"
+    "nome": "Ministério da Saúde, 22/12/2026; morte em Goiás: SES-GO, na Agência Brasil",
+    "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/mpox-ministerio-da-saude-reforca-prevencao-e-assistencia-para-festas-de-fim-de-ano-e-carnaval"
    },
    "pt": {
-    "titulo": "Mpox: mais casos que em 2025",
-    "texto": "3.379 casos confirmados em 2026 (1.081 em todo o ano de 2025) e 5 mortes. São Paulo 1.024, Rio de Janeiro 894, Ceará 486 - nesses estados os casos caem nas últimas semanas; na Paraíba, Maranhão, Bahia, Pernambuco e Rio Grande do Sul sobem, em número menor.",
+    "titulo": "Mpox no Brasil em 2026",
+    "texto": "3.379 casos confirmados e 5 mortes, segundo o Ministério da Saúde em 22 de dezembro; no mesmo dia, Goiás confirmou mais uma. São Paulo 1.024, Rio de Janeiro 894, Ceará 486: ali os casos caem. Na Paraíba, Maranhão, Bahia, Pernambuco e Rio Grande do Sul sobem, em número menor.",
     "fazer": "Passa por contato direto com as lesões da pele. Apareceram bolhas ou feridas com febre ou ínguas: evite contato próximo e procure uma unidade de saúde. Não divida toalhas, roupas e talheres."
    },
    "ru": {
-    "titulo": "Мпокс: случаев больше, чем в 2025",
-    "texto": "3 379 подтверждённых случаев в 2026 году (1 081 за весь 2025 год) и 5 смертей. Сан-Паулу 1 024, Рио-де-Жанейро 894, Сеара 486 - там в последние недели случаев всё меньше; в Параибе, Мараньяне, Баие, Пернамбуку и Риу-Гранди-ду-Сул растёт, но случаев мало.",
+    "titulo": "Мпокс в Бразилии в 2026 году",
+    "texto": "3 379 подтверждённых случаев и 5 смертей по данным Минздрава на 22 декабря; в тот же день штат Гояс подтвердил ещё одну. Сан-Паулу 1 024, Рио-де-Жанейро 894, Сеара 486: там случаев всё меньше. В Параибе, Мараньяне, Баие, Пернамбуку и Риу-Гранди-ду-Сул растёт, но случаев меньше.",
     "fazer": "Передаётся при прямом контакте с высыпаниями на коже. Появились пузырьки или язвочки с температурой или увеличенными лимфоузлами: избегайте близкого контакта и идите в поликлинику. Не делитесь полотенцами, одеждой и приборами."
    }
   },
@@ -204,8 +204,8 @@
  "mundo": {
   "ebola": {
    "t": "2026-12-18",
-   "pt": "Vírus Bundibugyo, desde maio de 2026: 13.392 casos confirmados e 6.710 mortes até 15 de dezembro. Não há vacina para este vírus. No Brasil não há caso confirmado, e o Ministério da Saúde considera o risco baixo.",
-   "ru": "Вирус Бундибуджо, с мая 2026 года: 13 392 подтверждённых случая и 6 710 смертей к 15 декабря. Вакцины от этого вируса нет. В Бразилии подтверждённых случаев нет, Минздрав считает риск низким."
+   "pt": "Vírus Bundibugyo, desde maio de 2026: 13.566 casos confirmados e 6.800 mortes na RD Congo até 18 de dezembro. Ainda não há vacina aprovada para este vírus; há testes em andamento. No Brasil não há caso confirmado, e o Ministério da Saúde considera o risco baixo.",
+   "ru": "Вирус Бундибуджо, с мая 2026 года: 13 566 подтверждённых случаев и 6 800 смертей в ДР Конго к 18 декабря. Одобренной вакцины от этого вируса пока нет, идут испытания. В Бразилии подтверждённых случаев нет, Минздрав считает риск низким."
   },
   "nipah": {
    "t": "2026-12-19",
