@@ -7,42 +7,46 @@
    "d": "sarampo",
    "tipo": "surto",
    "n": 3,
-   "t": "2026-12-17",
-   "ate": "2027-01-31",
+   "t": "2026-12-21",
+   "ate": "2027-02-04",
    "ufs": [
     "AM"
    ],
    "municipios": [
     {
+     "c": "1300201",
+     "n": 20
+    },
+    {
+     "c": "1304062",
+     "n": 11
+    },
+    {
+     "c": "1300607",
+     "n": 9
+    },
+    {
      "c": "1303908",
      "n": 7
     },
     {
-     "c": "1300607",
-     "n": 4
-    },
-    {
-     "c": "1304062",
-     "n": 2
-    },
-    {
-     "c": "1300201",
-     "n": 2
+     "c": "1303700",
+     "n": 1
     }
    ],
    "fonte": {
-    "nome": "FVS-AM, na Agência Brasil",
-    "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/saude/audio/2026-12/amazonas-registra-45-casos-de-sarampo-na-triplice-fronteira"
+    "nome": "FVS-RCP (Amazonas), 23/12/2026",
+    "url": "https://www.fvs.am.gov.br/detalhe_noticia/fvs-rcp-atualiza-cenario-do-sarampo-no-amazonas-e-reforca-a-vacinacao"
    },
    "pt": {
     "titulo": "Sarampo no Alto Solimões",
-    "texto": "Surto ativo na fronteira com Peru e Colômbia: 45 casos confirmados de 1º de setembro a 14 de dezembro, 30 deles de moradores do Peru. Quase 9 em cada 10 não tinham vacina.",
+    "texto": "Surto ativo no Alto Solimões: 48 casos confirmados de 1º de setembro a 21 de dezembro. Atalaia do Norte 20, Tabatinga 11, Benjamin Constant 9, São Paulo de Olivença 7, Santo Antônio do Içá 1. Na conta de 14/12, 30 moradores do Peru apareciam à parte. Quase 90% não eram vacinados.",
     "fazer": "Confira a caderneta: a vacina é a tríplice viral, de graça no SUS. Febre com manchas vermelhas e tosse, coriza ou olhos vermelhos: use máscara e procure uma unidade de saúde."
    },
    "ru": {
     "titulo": "Корь в Алту-Солимойнс",
-    "texto": "Активная вспышка на границе с Перу и Колумбией: 45 подтверждённых случаев с 1 сентября по 14 декабря, 30 из них - жители Перу. Почти 9 из 10 заболевших не были привиты.",
-    "fazer": "Проверьте прививочную карту: нужна вакцина tríplice viral, в SUS бесплатно. Температура с красной сыпью и кашель, насморк или красные глаза: наденьте маску и идите в поликлинику."
+    "texto": "Активная вспышка в Алту-Солимойнс: 48 подтверждённых случаев с 1 сентября по 21 декабря. Аталая-ду-Норти 20, Табатинга 11, Бенжамин-Констант 9, Сан-Паулу-ди-Оливенса 7, Санту-Антониу-ду-Иса 1. В данных на 14 декабря жители Перу (30) шли отдельно. Почти 90% не были привиты.",
+    "fazer": "Проверьте прививочную карту: вакцина от кори - tríplice viral, в SUS бесплатно. Температура с красной сыпью и кашель, насморк или красные глаза: наденьте маску и идите в поликлинику."
    }
   },
   {
