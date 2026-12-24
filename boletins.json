@@ -34,6 +34,14 @@
      "n": 1
     }
    ],
+   "mudou": {
+    "de": 45,
+    "para": 48,
+    "desde": "2026-12-14",
+    "novos": [
+     "1303700"
+    ]
+   },
    "fonte": {
     "nome": "FVS-RCP (Amazonas), 23/12/2026",
     "url": "https://www.fvs.am.gov.br/detalhe_noticia/fvs-rcp-atualiza-cenario-do-sarampo-no-amazonas-e-reforca-a-vacinacao"
